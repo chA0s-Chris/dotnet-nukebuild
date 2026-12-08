@@ -16,8 +16,8 @@ The image is tagged for the current .NET releases and is based on the correspond
 
 | Tags       | Status | SDK      | Runtime | Base            |
 |------------|--------|----------|---------|-----------------|
-| 11, latest | STS    | 11.0.100 | 11.0.0  | Ubuntu Resolute |
-| 10         | LTS    | 10.0.404 | 10.0.15 | Ubuntu Noble    |
+| 11, latest | STS    | 11.0.101 | 11.0.1  | Ubuntu Resolute |
+| 10         | LTS    | 10.0.405 | 10.0.16 | Ubuntu Noble    |
 
 ## Additional software
 
