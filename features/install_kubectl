@@ -1,7 +1,7 @@
 # install kubectl
-ENV KUBECTL_VERSION="1.37.2"
+ENV KUBECTL_VERSION="1.37.3"
 RUN curl -L https://dl.k8s.io/v${KUBECTL_VERSION}/bin/linux/amd64/kubectl -o kubectl \
-    && kubectl_sha512='a8aea87a6e6b4e1d77e124c56daef87ac807c16885ba1faf460484544fccdba2021ff68de6af61c586834a6a0836a9e6e9868b5ff97b238f7fdc3bfe860aeaa9' \
+    && kubectl_sha512='7cb470ef6e57910301a77ce27c28298c2b9fd0820c0ffe5f28b2ca7c327ab8725aae0e98b3733e27bcbdf5c81e6549f9dc859e835b8ccf10f27d113aafd94434' \
     && echo "$kubectl_sha512 kubectl" | sha512sum -c - \
     && chmod +x kubectl \
     && mv kubectl /usr/bin/kubectl \
