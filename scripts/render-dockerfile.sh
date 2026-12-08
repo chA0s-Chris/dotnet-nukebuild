@@ -21,7 +21,6 @@ FEATURE_ORDER=(
   "install_docker_pushrm:FEATURE_INSTALL_DOCKER_PUSHRM"
   "install_kubectl:FEATURE_INSTALL_KUBECTL"
   "install_nuke:FEATURE_INSTALL_NUKE"
-  "install_nuke9:FEATURE_INSTALL_NUKE9"
   "install_fallout:FEATURE_INSTALL_FALLOUT"
   "install_node:FEATURE_INSTALL_NODE"
 )
@@ -58,10 +57,6 @@ fi
 
 if [ "${#IMAGE_TAGS[@]}" -eq 0 ]; then
   fail "${IMAGE_CONFIG}: IMAGE_TAGS is not set"
-fi
-
-if [ "${FEATURE_INSTALL_NUKE}" = true ] && [ "${FEATURE_INSTALL_NUKE9}" = true ]; then
-  fail "${IMAGE_CONFIG}: install_nuke and install_nuke9 both set NUKE_TOOL_VERSION; enable only one"
 fi
 
 # copy base

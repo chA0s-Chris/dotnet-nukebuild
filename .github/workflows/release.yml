@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       images:
-        description: "Image configurations to publish, comma separated (for example sdk-9.0). Empty publishes all."
+        description: "Image configurations to publish, comma separated (for example sdk-10.0). Empty publishes all."
         required: false
         default: ""
 

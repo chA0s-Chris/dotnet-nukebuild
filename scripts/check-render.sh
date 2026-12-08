@@ -102,13 +102,6 @@ expect_rejected() {
 }
 
 check_rejections() {
-  cat > "${WORK_PATH}/both-nuke" <<'CONFIG'
-BASE_IMAGE_FILE="./basefiles/sdk-10.0-base"
-IMAGE_TAGS=("check")
-FEATURE_INSTALL_NUKE=true
-FEATURE_INSTALL_NUKE9=true
-CONFIG
-
   cat > "${WORK_PATH}/no-base-image" <<'CONFIG'
 IMAGE_TAGS=("check")
 CONFIG
@@ -122,7 +115,6 @@ BASE_IMAGE_FILE="./basefiles/does-not-exist"
 IMAGE_TAGS=("check")
 CONFIG
 
-  expect_rejected "both Nuke features enabled" "${WORK_PATH}/both-nuke"
   expect_rejected "BASE_IMAGE_FILE unset" "${WORK_PATH}/no-base-image"
   expect_rejected "IMAGE_TAGS unset" "${WORK_PATH}/no-tags"
   expect_rejected "base image file missing" "${WORK_PATH}/missing-base-image"
