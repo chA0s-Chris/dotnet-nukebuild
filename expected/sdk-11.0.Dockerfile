@@ -44,9 +44,9 @@ RUN mkdir -p ~/.docker/cli-plugins \
     && chmod +x ~/.docker/cli-plugins/docker-pushrm
 
 # install kubectl
-ENV KUBECTL_VERSION="1.37.3"
+ENV KUBECTL_VERSION="1.38.0"
 RUN curl -L https://dl.k8s.io/v${KUBECTL_VERSION}/bin/linux/amd64/kubectl -o kubectl \
-    && kubectl_sha512='7cb470ef6e57910301a77ce27c28298c2b9fd0820c0ffe5f28b2ca7c327ab8725aae0e98b3733e27bcbdf5c81e6549f9dc859e835b8ccf10f27d113aafd94434' \
+    && kubectl_sha512='6e3fce471d5d2a3fc4021994ea8257168a91b36220cc6bcc7fc27183cdace17a1e0f858ffd6e6ea3ebb2fb355d87e6f9764490a9e749476c6b0f4ec156bd0349' \
     && echo "$kubectl_sha512 kubectl" | sha512sum -c - \
     && chmod +x kubectl \
     && mv kubectl /usr/bin/kubectl \
@@ -57,7 +57,7 @@ RUN dotnet tool install --global Nuke.GlobalTool --version ${NUKE_TOOL_VERSION}
 # install fallout
 # a bare `fallout` prompts to set up a build and fails outside a build repository;
 # `fallout :complete` starts the tool without one, so the build fails if it cannot run
-ENV FALLOUT_TOOL_VERSION="10.5.0"
+ENV FALLOUT_TOOL_VERSION="10.5.1"
 RUN dotnet tool install --global Fallout.GlobalTool --version ${FALLOUT_TOOL_VERSION} \
     && fallout :complete
 

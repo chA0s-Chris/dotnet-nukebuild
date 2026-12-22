@@ -1,4 +1,4 @@
 BASE_IMAGE_FILE="./basefiles/sdk-11.0-base"
-IMAGE_TAGS=("11" "latest" "11.1")
+IMAGE_TAGS=("11" "latest" "11.2")
 
 # install all features
