@@ -24,7 +24,7 @@ The image is tagged for the current .NET releases and is based on the correspond
 * Docker CLI 29.10.2
 * kubectl 1.38.0
 * [nuke](https://nuke.build) 10.1.0 as global tool
-* [Fallout](https://fallout.build) 10.5.1 as global tool
+* [Fallout](https://fallout.build) 10.5.2 as global tool
 * Azure Artifacts Credential Provider
 * docker pushrm 1.9.0 ([Docker Push Readme](https://github.com/christian-korneck/docker-pushrm))
 * git 2.53.0
